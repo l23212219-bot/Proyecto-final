@@ -1,0 +1,38 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Proyecto final — Modelado y control del sistema endocrino
+  aplicado al síndrome de ovario poliquístico (SOP)
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Sergio Andree
+    family-names: Navarro Rodriguez
+    email: l23212219@tijuana.tecnm.mx
+    affiliation: TECNM-ITT
+  - given-names: Emiliano
+    family-names: Gómez
+    email: l23212196@tijuana.tecnm.mx
+    affiliation: TECNM-ITT
+  - given-names: Kiara
+    family-names: Trinidad
+    email: l23212240@tijuana.tecnm.mx
+    affiliation: TECNM-ITT
+repository-code: 'https://github.com/l23212219-bot/Proyecto-final'
+keywords:
+  - sistema endocrino
+  - síndrome de ovario poliquístico
+  - eje hipotálamo–hipófisis–ovario
+  - circuito RLC
+  - función de transferencia
+  - controlador PI
+  - Matlab
+  - Simulink
+  - Python
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
