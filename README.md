@@ -462,12 +462,12 @@ $$
 
 | Ganancia | Valor |
 |---|---:|
-| $k_P$ | 53640.8083 |
-| $k_I$ | 5036623.8556 |
+| $k_P$ | 461514.0845 |
+| $k_I$ | 3414506425.5587 |
 | $k_D$ | 0 |
 
 $$
-K(s)=\frac{53640.8083s+5036623.8556}{s}
+K(s)=\frac{461514.0845s+3412506425.5587}{s}
 $$
 
 La implementación en Python establece una retroalimentación negativa unitaria alrededor de la planta del control sano:
